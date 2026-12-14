@@ -1,0 +1,24 @@
+@LabRedis_HostAddress = http://localhost:5244
+
+
+GET {{LabRedis_HostAddress}}/cars/1
+
+###
+
+PUT {{LabRedis_HostAddress}}/cars/1
+Content-Type: application/json
+
+{
+  "brand": "BMW",
+  "model": "X5",
+  "year": 2024,
+  "price": 8500000
+}
+
+###
+
+DELETE {{LabRedis_HostAddress}}/cars/1
+
+###
+
+GET {{LabRedis_HostAddress}}/cache
